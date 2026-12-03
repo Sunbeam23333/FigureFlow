@@ -1,5 +1,9 @@
 # Paper Figure QA
 
+For a published Figure 1 with real examples, use [the paired evidence test](verified-evidence.md)
+in addition to the checks below. Whole-figure similarity does not establish that a
+particular method, frame, label, or trajectory is still in the correct slot.
+
 ## Semantic audit
 
 - The figure supports one clear claim.

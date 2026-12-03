@@ -1,0 +1,5 @@
+# Offline reconstruction; the public templates do not contain third-party artwork.
+PyMuPDF==1.27.2.2
+pypdf>=6.10,<7
+numpy>=2,<3
+Pillow>=11,<13

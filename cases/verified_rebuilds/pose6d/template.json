@@ -1,0 +1,22 @@
+{
+  "id":"pose6d",
+  "cohort_id":"iclr-2025-b61affbe",
+  "title":"6D Object Pose Tracking in Internet Videos for Robotic Manipulation",
+  "venue":"ICLR 2025",
+  "source_url":"https://proceedings.iclr.cc/paper_files/paper/2025/file/50e13537f46656a94a7acaf022921385-Paper-Conference.pdf",
+  "source_sha256":"8e4e4f45abfc812486b46818df5deb5781acf17d160d5d6fbd88f2f0c51d9a09",
+  "source_page":1,
+  "source_crop":[109,502,501,610],
+  "figure":1,
+  "evidence_status":"measured",
+  "evidence_scope":"Published qualitative demonstration, not a rerun of FreePose or an independently measured robot trajectory.",
+  "claim":"The authors show an instructional pouring video, a retrieved similar mesh, an estimated object pose trajectory and its transfer to a real robotic manipulator.",
+  "geometry":"Top-left standalone figure coordinates in PDF points; the four source images have separate pixel grids and slightly different authored physical sizes.",
+  "label_style":{"source_font_resource":"F80","source_font":"NimbusRomNo9L-Regu","font_size_pt":7.535811,"baseline_y":105.185364,"word_space_1000em":250},
+  "panels":[
+    {"id":"a-instructional-video","pdf_name":"InstructionalVideo","source_pixels":[720,720],"source_pixel_md5":"61be23737bffc277c8416ca6a42b5787","dest":[1.791122,1.795410,97.080002,97.084290],"label":"(a) input video","label_x":27.253387,"evidence":"Photographed human demonstration: a person pours from a bottle into a glass."},
+    {"id":"b-retrieved-mesh","pdf_name":"RetrievedMesh","source_pixels":[420,420],"source_pixel_md5":"1d4f465fd07f4e1c8f498d2ce025b585","dest":[99.468216,1.793030,194.761108,97.085938],"label":"(b) retrieved mesh","label_x":119.644058,"kerning_after":{"9":25,"10":15},"evidence":"Authors' rendering of the similar retrieved CAD mesh, not a photograph or exact scan of the bottle."},
+    {"id":"c-estimated-object-trajectory","pdf_name":"ObjectTrajectory","source_pixels":[420,420],"source_pixel_md5":"7bc589e671fedf828887a14d217657c2","dest":[197.146149,1.793030,292.439056,97.085938],"label":"(c) 6D pose trajectory","label_x":211.836365,"evidence":"Published observation and estimated colored pose overlay retained together; no unobserved 6D coordinates are invented."},
+    {"id":"d-retargeted-robot-trajectory","pdf_name":"RobotExecution","source_pixels":[599,600],"source_pixel_md5":"43c99a501967c14573ee7d909932142e","dest":[294.823242,1.712524,390.117432,97.165771],"label":"(d) robot trajectory","label_x":313.801453,"evidence":"Photograph of the seven-axis robot executing the retargeted object motion."}
+  ]
+}

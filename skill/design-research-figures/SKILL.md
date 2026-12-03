@@ -85,6 +85,11 @@ Do not infer 3D coordinates from projected tracks, timestamps from ordinal
 columns, or single-clip scores from aggregate metrics. Compare at native paper
 width and verify the named evidence regions before accepting a revision.
 
+For a source-faithful PDF rebuild with real case imagery, bind every image to its
+method, frame or role and verify the **printed** label in its position. Run the
+[paired evidence checks](references/verified-evidence.md) before accepting a
+side-by-side or a revision. A visually identical flattened export is not an editable master.
+
 For older main-figure replication templates, use
 `exact_templates/replication_registry.json` and validate it with
 `scripts/validate_mainfigure_registry.py` before rendering. Each entry binds

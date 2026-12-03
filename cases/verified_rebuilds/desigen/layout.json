@@ -1,0 +1,16 @@
+{
+  "id": "desigen",
+  "title": "Desigen: A Pipeline for Controllable Design Template Generation",
+  "official_pdf": "https://openaccess.thecvf.com/content/CVPR2024/papers/Weng_Desigen_A_Pipeline_for_Controllable_Design_Template_Generation_CVPR_2024_paper.pdf",
+  "source_sha256": "ecefef879afafd141cbacea171d3ba7db53e5fee833214318e7f333363ee7b57",
+  "source_page": 1,
+  "source_crop": [63,216,532,341],
+  "claim": "Four published design templates pair their generated backgrounds and text-placement boxes with the matching content instruction and layout constraint.",
+  "mask_style": {"width_pt": 0.63983285, "dash_pt": [1.9194256,0.6397964], "RGB": [1,1,1]},
+  "columns": [
+    {"id":"from-scratch.gundam","image_md5":"a2f5b0b748e18c11c9ffa5a8349b41c0","image":[1.52533,1.31302,110.34799,82.9519],"boxes":[[8.35410,36.72635,47.31313,44.95587],[5.02727,26.22054,50.90262,34.45007]],"type_offset":[0,0],"anchors":["Heavy arms Gundam","Text Box"]},
+    {"id":"from-scratch.tent","image_md5":"9e67a578626c08b93687b3eaa72e8602","image":[113.32463,1.31302,222.14728,82.9519],"boxes":[[117.65828,29.28473,218.82047,34.71272],[134.42378,36.63879,202.71155,41.10376]],"type_offset":[0,0],"anchors":["A tent in a field","Text Box"]},
+    {"id":"fixed-mask.sunset","image_md5":"0a6b2c9f3a6e64ded87dbdb4307b4f8c","image":[247.79898,1.31302,356.62164,82.9519],"boxes":[[261.89426,15.97737,342.52560,43.59888],[261.89426,45.13098,342.52560,64.08521]],"type_offset":[0,0],"anchors":["A picture of sunset","Given layout mask"]},
+    {"id":"fixed-mask.flowers","image_md5":"a1713250555d1f872b90c464429b363c","image":[358.80960,1.31302,467.58850,82.9519],"boxes":[[413.39676,25.03864,463.12354,76.34198],[413.22168,7.92291,463.12354,22.45595]],"type_offset":[0,0],"anchors":["Yellow large flowers","Given layout mask"]}
+  ]
+}

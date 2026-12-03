@@ -1,0 +1,41 @@
+{
+  "freeinit": {
+    "title": "FreeInit: Bridging Initialization Gap in Video Diffusion Models",
+    "sample": "cvf-eccv2024-021ac96a",
+    "venue": "ECCV 2024", "page": 2, "crop": [134,116,481,326],
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00423.pdf",
+    "sha256": "4f621ca72147eabc48e2b76615926a772e3e85d09cb83341af931657b1e5a251",
+    "expected_slots": 32,
+    "headline": "同一帧位，属于哪个方法？",
+    "kicker": "METHOD × FRAME",
+    "story": "四个视频案例各比较两种方法设置；同一行从左到右是四个发表帧位。",
+    "preserve": "保留四组模型输出的原始像素、行列顺序、行名和分界虚线。",
+    "boundary": "这里还原的是论文选出的离散帧，不是重新生成的视频，也不推断帧间隔。"
+  },
+  "pose6d": {
+    "title": "6D Object Pose Tracking in Internet Videos for Robotic Manipulation",
+    "sample": "iclr-2025-b61affbe",
+    "venue": "ICLR 2025", "page": 1, "crop": [109,502,501,610],
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/50e13537f46656a94a7acaf022921385-Paper-Conference.pdf",
+    "sha256": "8e4e4f45abfc812486b46818df5deb5781acf17d160d5d6fbd88f2f0c51d9a09",
+    "expected_slots": 4,
+    "headline": "同一次倒饮料动作，四种不同的证据",
+    "kicker": "VIDEO → MESH → POSE → ROBOT",
+    "story": "从示范视频出发，经过检索网格和叠加姿态的画面，最后对应到实体机器人的动作。",
+    "preserve": "四格分别绑定视频、网格、姿态和机器人，保持原图的轨迹外观和文字次序。",
+    "boundary": "轨迹是作者发表的二维画面，本次没有重估六自由度姿态或重新运行机器人。"
+  },
+  "desigen": {
+    "title": "Desigen: A Pipeline for Controllable Design Template Generation",
+    "sample": "cvf-cvpr2024-15b1d7cf",
+    "venue": "CVPR 2024", "page": 1, "crop": [63,216,532,341],
+    "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Weng_Desigen_A_Pipeline_for_Controllable_Design_Template_Generation_CVPR_2024_paper.pdf",
+    "sha256": "ecefef879afafd141cbacea171d3ba7db53e5fee833214318e7f333363ee7b57",
+    "expected_slots": 4,
+    "headline": "底图、文字框与内容说明必须一一对应",
+    "kicker": "IMAGE × LAYOUT",
+    "story": "左两例从头生成模板，右两例给定版式；每张底图下面都有自己的内容说明和文字框数。",
+    "preserve": "案例图按论文中的显示比例重放；白色虚线框和版式说明独立绘制。",
+    "boundary": "这是论文发表的生成样例，不是实拍照片；不按底图文件的方形像素强行改回正方形。"
+  }
+}

@@ -23,11 +23,20 @@ def fit(image: Image.Image, size: tuple[int, int]) -> Image.Image:
     return ImageOps.contain(image.convert("RGB"), size, Image.Resampling.LANCZOS)
 
 
+def artwork(path: Path) -> Image.Image:
+    if path.suffix.lower()==".pdf":
+        import pymupdf
+        with pymupdf.open(path) as d:
+            if len(d)!=1:
+                raise ValueError("provide a single standalone figure, not a full paper")
+            return d[0].get_pixmap(matrix=pymupdf.Matrix(2,2),alpha=False).pil_image().convert("RGB")
+    with Image.open(path) as im:
+        return im.convert("RGB")
+
+
 def compare(reference: Path, candidate: Path, output: Path) -> None:
-    with Image.open(reference) as im:
-        ref = fit(im, (1400, 1050))
-    with Image.open(candidate) as im:
-        cand = fit(im, (1400, 1050))
+    ref = fit(artwork(reference), (1400, 1050))
+    cand = fit(artwork(candidate), (1400, 1050))
     canvas = Image.new("RGB", (2880, 1170), "#f1f3f5")
     draw = ImageDraw.Draw(canvas)
     try:
@@ -55,8 +64,18 @@ def main() -> None:
     parser.add_argument("reference", type=Path)
     parser.add_argument("candidate", type=Path)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--contract", type=Path, help="Source-bound slots and label regions (two standalone PDFs).")
+    parser.add_argument("--source", type=Path, help="The original, digest-locked published paper, not a thumbnail.")
     args = parser.parse_args()
+    if bool(args.contract)!=bool(args.source):
+        parser.error("--contract and --source must be supplied together")
     compare(args.reference, args.candidate, args.output)
+    if args.contract:
+        from verify_evidence_pair import verify
+        result=verify(args.reference,args.candidate,json.loads(args.contract.read_text()),args.source)
+        args.output.with_suffix(".evidence.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n")
+        if not result["passed"]:
+            raise SystemExit(1)
 
 
 if __name__ == "__main__":

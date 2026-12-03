@@ -1,5 +1,9 @@
 # Case-study-in-flow composition
 
+When replicating an existing paper rather than proposing a new layout, adopt
+the author's printed placement and bind each evidence layer to its original role;
+see [verified PDF evidence pairs](verified-evidence.md) for the executable gates.
+
 Use this grammar when a paper's main method figure needs to show both the
 mechanism and a real qualitative case. The case is not a decorative thumbnail:
 it is an evidence layer that enters at the input, passes through the relevant

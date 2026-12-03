@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "id": "freeinit",
+  "title": "FreeInit: Bridging Initialization Gap in Video Diffusion Models",
+  "source_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00423.pdf",
+  "source_page_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/423_ECCV_2024_paper.php",
+  "source_sha256": "4f621ca72147eabc48e2b76615926a772e3e85d09cb83341af931657b1e5a251",
+  "figure": 1,
+  "page": 2,
+  "crop_pt": [134, 116, 481, 326],
+  "evidence_status": "measured",
+  "font": {
+    "name": "SegoePrint-Bold",
+    "xref": 840,
+    "color_space_xref": 839
+  },
+  "strips": [
+    {
+      "case": "candles",
+      "method": "AnimateDiff",
+      "condition": "baseline",
+      "label": "AnimateDiff",
+      "baseline_pt": [67.345764, 49.059814],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 4.559235, 8.426193, 10.095016, 15.956726, 19.375854, 22.103302, 25.156067, 29.796783, 31.465607, 33.623291],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 8,
+          "raw_sha256": "1f34ca72cbbb313133e68694a0973287480b4517d77f2d0c8678c75e4703accd",
+          "place_pt": [1.99617, 1.425407, 43.535767, 42.964996]
+        },
+        {
+          "ordinal": 2,
+          "xref": 9,
+          "raw_sha256": "6af6ad4a09147456fd717211bd03e44e44542dcc7f7ce697e7fcaa6de2bd1c35",
+          "place_pt": [43.535767, 1.425407, 85.075348, 42.964996]
+        },
+        {
+          "ordinal": 3,
+          "xref": 10,
+          "raw_sha256": "f131d2191a30a292a85ca6731666f6fc34491c24955922d442569d7b028479be",
+          "place_pt": [85.075394, 1.425407, 126.61499, 42.964996]
+        },
+        {
+          "ordinal": 4,
+          "xref": 11,
+          "raw_sha256": "2f39b444c0b00daaa336aef32a098b9db9ca010aec0631ac443abb1c9db382d2",
+          "place_pt": [126.61499, 1.425407, 168.154572, 42.964996]
+        }
+      ]
+    },
+    {
+      "case": "candles",
+      "method": "AnimateDiff",
+      "condition": "freeinit",
+      "label": "AnimateDiff + FreeInit",
+      "baseline_pt": [52.160477, 99.704956],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 4.559235, 8.426193, 10.095016, 15.956726, 19.375854, 22.103302, 25.156067, 29.796783, 31.465607, 33.623306, 35.780991, 38.14209, 41.479736, 43.840836, 47.300995, 50.272293, 53.325058, 56.377838, 58.209625, 62.076584, 63.745407],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 4,
+          "raw_sha256": "8fcdd1c0c08a9fd2a0c330bc3e2426561a88371da1c684db09f121eae8d536b4",
+          "place_pt": [2.317947, 52.077332, 43.857544, 93.616913]
+        },
+        {
+          "ordinal": 2,
+          "xref": 5,
+          "raw_sha256": "2cd22869963582139ab9c38441444ab12fd74c1daea2e822b841a7b8f6ab846e",
+          "place_pt": [43.857544, 52.077332, 85.397125, 93.616913]
+        },
+        {
+          "ordinal": 3,
+          "xref": 6,
+          "raw_sha256": "1135d94609b4373e06deaf720067e098ccccde3a90b70077231e96bd3d974409",
+          "place_pt": [85.397156, 52.077332, 126.936737, 93.616913]
+        },
+        {
+          "ordinal": 4,
+          "xref": 7,
+          "raw_sha256": "939da6658d4043a98e62b6a4bf06ba1541334aee1ac50e23f9de5b5c77230c82",
+          "place_pt": [126.936768, 52.077332, 168.476349, 93.616913]
+        }
+      ]
+    },
+    {
+      "case": "red-wine",
+      "method": "VideoCrafter",
+      "condition": "baseline",
+      "label": "VideoCrafter",
+      "baseline_pt": [243.541962, 48.981689],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 4.192871, 5.859344, 9.723969, 12.779694, 16.075714, 20.145477, 23.119141, 26.538269, 28.697113, 31.424561, 34.480286],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 16,
+          "raw_sha256": "b20682d4e9cd78f5b13da424cbc7102fcbcc14764433c0a655227512b5ca6d89",
+          "place_pt": [179.234985, 1.425407, 220.774567, 42.964996]
+        },
+        {
+          "ordinal": 2,
+          "xref": 17,
+          "raw_sha256": "0fe2a172a6b73bfaeff5f99bbd98c09fa282556cc58439cac0e1de173b552594",
+          "place_pt": [220.774597, 1.425407, 262.314178, 42.964996]
+        },
+        {
+          "ordinal": 3,
+          "xref": 18,
+          "raw_sha256": "0398aa0095a30cfab02cfb7c1dae464e8b75983e1058323a668cb9db3a7e3e0f",
+          "place_pt": [262.26709, 1.425407, 303.806671, 42.964996]
+        },
+        {
+          "ordinal": 4,
+          "xref": 19,
+          "raw_sha256": "764f52d2aa1ee856fb5750f5b7b585acb1d9467f685ea286b379aeda86aa784c",
+          "place_pt": [303.806732, 1.425407, 345.346313, 42.964996]
+        }
+      ]
+    },
+    {
+      "case": "red-wine",
+      "method": "VideoCrafter",
+      "condition": "freeinit",
+      "label": "VideoCrafter + FreeInit",
+      "baseline_pt": [228.195923, 99.704956],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 4.192871, 5.859344, 9.723969, 12.779694, 16.075714, 20.145508, 23.119141, 26.538269, 28.697113, 31.424561, 34.480286, 37.453918, 39.817932, 43.154999, 45.519043, 48.979187, 51.95282, 55.008545, 58.06424, 59.894836, 63.75946, 65.425934],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 12,
+          "raw_sha256": "82425f6ccce4e21aea1e2ad3c8bf2169fc01ab29a322b3c6aa260132ff36908b",
+          "place_pt": [179.234985, 52.077332, 220.774567, 93.616913]
+        },
+        {
+          "ordinal": 2,
+          "xref": 13,
+          "raw_sha256": "0191be81400c9c4e9326947b5ca607a1d3b932464e7ef0ec2f9bcb62374a34ce",
+          "place_pt": [220.774597, 52.077332, 262.314178, 93.616913]
+        },
+        {
+          "ordinal": 3,
+          "xref": 14,
+          "raw_sha256": "addd29c74214bde5359d4e3cd3c142a0db462de8482a9e887139b09304ab2283",
+          "place_pt": [262.26709, 52.077332, 303.806671, 93.616913]
+        },
+        {
+          "ordinal": 4,
+          "xref": 15,
+          "raw_sha256": "50dc39be06c5e698ceb38d8007f542a4758fb40c3c884babb50ad65ab03f9b31",
+          "place_pt": [303.806732, 52.077332, 345.346313, 93.616913]
+        }
+      ]
+    },
+    {
+      "case": "guitarists",
+      "method": "AnimateDiff",
+      "condition": "baseline",
+      "label": "AnimateDiff",
+      "baseline_pt": [66.919067, 156.602478],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 4.559235, 8.426193, 10.095016, 15.956726, 19.375854, 22.103302, 25.156067, 29.796783, 31.465607, 33.623291],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 20,
+          "raw_sha256": "12f12482f4d5abbae43b01d4a003ee6ec4e19313c04deb8fdd51a73474698daf",
+          "place_pt": [1.99617, 109.01886, 43.535767, 150.558441]
+        },
+        {
+          "ordinal": 2,
+          "xref": 21,
+          "raw_sha256": "addea506b74ddb801814337104492ca2dd361403552de2e017b35de609dff6f0",
+          "place_pt": [43.535767, 109.01886, 85.075348, 150.558441]
+        },
+        {
+          "ordinal": 3,
+          "xref": 22,
+          "raw_sha256": "051db898b37604ea8dd2ca144140e093895fe8b5522644e19e457bdb1ba731c4",
+          "place_pt": [85.075394, 109.01886, 126.61499, 150.558441]
+        },
+        {
+          "ordinal": 4,
+          "xref": 23,
+          "raw_sha256": "e0bfb986f2832ca7aa8b4cc517f36047dee3f362b15ec6d65a72f7ace46dec0f",
+          "place_pt": [126.61499, 109.01886, 168.154572, 150.558441]
+        }
+      ]
+    },
+    {
+      "case": "guitarists",
+      "method": "AnimateDiff",
+      "condition": "freeinit",
+      "label": "AnimateDiff + FreeInit",
+      "baseline_pt": [51.683136, 207.091248],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 4.559235, 8.426193, 10.095016, 15.956726, 19.375854, 22.103302, 25.156067, 29.796783, 31.465607, 33.623291, 35.780991, 38.14209, 41.479736, 43.840836, 47.300995, 50.272293, 53.325073, 56.377838, 58.209625, 62.076584, 63.745422],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 24,
+          "raw_sha256": "6b6715a4222a0834ed011b1c14999da9365d98ba773eae705d12adfdeb553278",
+          "place_pt": [1.840652, 159.563019, 43.380249, 201.1026]
+        },
+        {
+          "ordinal": 2,
+          "xref": 25,
+          "raw_sha256": "fa06a27472d37b240c73e533a1dabbce5c89e43c328d5f328d2529d87a881aee",
+          "place_pt": [43.380249, 159.563019, 84.91983, 201.1026]
+        },
+        {
+          "ordinal": 3,
+          "xref": 26,
+          "raw_sha256": "dfe0cef691808fc6d0ec8a726eb9fbfe2dab2bd4a0920d71381ee3449130c425",
+          "place_pt": [84.919861, 159.563019, 126.459442, 201.1026]
+        },
+        {
+          "ordinal": 4,
+          "xref": 27,
+          "raw_sha256": "b5018b78315e67d16e52c5ec51fda201ac14ceeb55f7f54907e1b98a089f5fda",
+          "place_pt": [126.459473, 159.563019, 167.999054, 201.1026]
+        }
+      ]
+    },
+    {
+      "case": "fencing",
+      "method": "ModelScope",
+      "condition": "baseline",
+      "label": "ModelScope",
+      "baseline_pt": [245.129761, 156.446167],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 5.535797, 8.832397, 12.697601, 15.748047, 17.4151, 21.163086, 24.137299, 27.433929, 31.217072],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 28,
+          "raw_sha256": "598ca7f21354e733b6873f892af510734be72412baf4d05b895202580e48a708",
+          "place_pt": [179.234985, 108.899689, 220.774567, 150.43927]
+        },
+        {
+          "ordinal": 2,
+          "xref": 29,
+          "raw_sha256": "10c3ba2b37e679185c2080c9acb38c153202a2b512b54add71300eff69c3d0fb",
+          "place_pt": [220.774597, 108.899689, 262.314178, 150.43927]
+        },
+        {
+          "ordinal": 3,
+          "xref": 30,
+          "raw_sha256": "be2c5d92a6dd30ae43d9c6d618e4f6d49f7f1c2f9b7fd95fe094a28a3fe218f3",
+          "place_pt": [262.26709, 108.899689, 303.806671, 150.43927]
+        },
+        {
+          "ordinal": 4,
+          "xref": 31,
+          "raw_sha256": "7ea47b2ad7ee6176501037adf54a150c6eccea350202de5e740bb9d7adfa78d8",
+          "place_pt": [303.806732, 108.899689, 345.346313, 150.43927]
+        }
+      ]
+    },
+    {
+      "case": "fencing",
+      "method": "ModelScope",
+      "condition": "freeinit",
+      "label": "ModelScope + FreeInit",
+      "baseline_pt": [229.783508, 207.325684],
+      "size_pt": 5.8617,
+      "advances_pt": [0, 5.535797, 8.832397, 12.697601, 15.748047, 17.4151, 21.163086, 24.137299, 27.433929, 31.217072, 34.267487, 36.626251, 39.963898, 42.322632, 45.783386, 48.75177, 51.802185, 54.852631, 56.683807, 60.549011, 62.216095],
+      "frames": [
+        {
+          "ordinal": 1,
+          "xref": 32,
+          "raw_sha256": "fa1508d7e4d0f4378950f35cd167c21d36b609806ad1f41589870d666d86153d",
+          "place_pt": [179.234985, 159.68222, 220.774567, 201.221802]
+        },
+        {
+          "ordinal": 2,
+          "xref": 33,
+          "raw_sha256": "8ec60b1a4fa9527983b0081f2808eca5072d9cec2fbddc7b058e766f3554f0ae",
+          "place_pt": [220.727509, 159.68222, 262.26709, 201.221802]
+        },
+        {
+          "ordinal": 3,
+          "xref": 34,
+          "raw_sha256": "dff1201a5a35ba46e3460f5c340febe8074646fedbc4e6ea31313f3daf9cfa4e",
+          "place_pt": [262.26709, 159.68222, 303.806671, 201.221802]
+        },
+        {
+          "ordinal": 4,
+          "xref": 35,
+          "raw_sha256": "5f61e6de8ba48155e7d80f276e7867cbe1c88d154fa60e1d86c678356a3210fd",
+          "place_pt": [303.759644, 159.68222, 345.299225, 201.221802]
+        }
+      ]
+    }
+  ],
+  "dividers": [
+    {
+      "start": [2.317917, 103.7948],
+      "end": [345.298889, 103.79483],
+      "width": 0.7327125,
+      "dash": [2.1981376, 0.7327125],
+      "gray_in_source_icc": 0.3490196
+    },
+    {
+      "start": [173.855652, 1.425415],
+      "end": [173.855682, 204.980988],
+      "width": 0.7327125,
+      "dash": [2.1981376, 0.7327125],
+      "gray_in_source_icc": 0.3490196
+    }
+  ]
+}

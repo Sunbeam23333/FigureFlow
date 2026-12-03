@@ -54,6 +54,10 @@ and [RAPID](https://openaccess.thecvf.com/content/CVPR2026/papers/Lin_RAPID_Reus
 Attribution and source manifests travel with those outputs; the MIT code
 license does not apply to third-party pixels, typefaces, or derived artwork.
 
+## Evidence-bound Figure 1 reconstructions
+
+The source-bound Figure 1 recipes in `cases/verified_rebuilds/` reference FreeInit (ECCV 2024), 6D Object Pose Tracking in Internet Videos for Robotic Manipulation (ICLR 2025), and Desigen (CVPR 2024). The versioned diagrams, sample imagery and embedded fonts are obtained locally from the pinned proceedings PDFs; this repository does not relicense or redistribute them. The sources and external PR design precedents are listed in the case documentation. PyMuPDF is an optional separate runtime (AGPL/commercial); no source code from the referenced PRs is vendored.
+
 ## Online services
 
 Use of the OpenAI API and generated output is also governed by the applicable OpenAI terms and policies. The MIT License for this repository does not grant API access, model weights, service credits, or rights beyond those terms.

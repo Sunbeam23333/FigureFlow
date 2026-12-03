@@ -46,6 +46,8 @@ python scripts/build_alphaedit_demo.py --output-dir demo/output/alphaedit_demo
 
 ### 顶会构图研究与可复用模板
 
+[227 篇验证后的真实案例复刻流程](cases/verified_rebuilds/README.md)：FreeInit 的方法 × 帧序、6D 姿态追踪的四格证据链、Desigen 的底图 × 版式。离线从作者发表的案例素材和独立图层重建，按源图位置、比例、可见文字和实际纸宽验收，生成原图 / 复刻图并排的 PDF。
+
 [Edit-by-Track 与 RAPID · CVPR 2026 Fig. 1](cases/cvpr26_video_pairs/README.md)：两种真实视频案例模板，分别保留三层帧叠片与投影轨迹、三种方法 × 五个对齐帧位。可离线重建，并将原图和重建图按发表尺寸并排输出；含逐帧、遮挡、色彩与指标来源验收。
 
 [六篇论文的九张分层复刻](cases/paper_rebuilds/README.md)：VideoWorld、Janus、Epona、GraphMimic、Motus、DynaVieW。给定对应版本的论文 PDF，即可生成同尺度的「原图 / 重建图」图册、离线 HTML 画廊、独立案例图块、可编辑 SVG 和纸面尺寸 PDF。原图仅用于对照；图块、原生图元和按需解析的论文矢量轮廓各有独立标识。
